@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Học Hoá cùng thầy Quốc Anh",
+  "description": "A high-fidelity virtual chemistry lab with a real-time simulation engine and an AI Teaching Layer that explains complex reactions and guides students through experiments.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
